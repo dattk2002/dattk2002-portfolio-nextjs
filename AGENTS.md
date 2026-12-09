@@ -61,7 +61,7 @@ The canonical case-study records live in `lib/projects.ts`; the following table 
 | Mystical Orb | Freelance contributions, 2026 | Next.js/React reading flow with sign-in/refresh continuity; marketing/shared-reading pages, native/clipboard sharing and optional question disclosure; EN/VI and consent controls. Frontend ownership only; public homepage capture. |
 | OathFront | Independent, Oct 2026–Present | Solo ownership of an actively developed PvE card game; four Three.js arenas, direct card dragging and semantic controls, deterministic TypeScript engine/bots, Fastify, Neon PostgreSQL/Drizzle, and Vercel. Homepage capture is the primary image; desktop/mobile Moonroot gameplay captures illustrate the renderer. |
 | Panda POS & Manager | Client production, contributions in 2024 & 2026 | React/TypeScript reservations/preorders, partial payments, invoice reprinting, reports/Excel, filtering/pagination; NestJS/TypeORM receipts, payroll, partners, debts, assets and finance reports; attendance and authenticated debt access. Backend work in 2024 must not be presented as first completed in 2026. Gallery uses official product captures. |
-| Fastcare | Client production, internship contributions Dec 2023–Mar 2024 | Next.js promotions, validated booking/reCAPTCHA, shared API-driven mega menu, responsive pages, and Sentry reporting/tracing/replay/profiling. The displayed period scopes the internship contribution, not a claim about the entire product’s lifetime. |
+| Fastcare | Client production, internship contributions Dec 2023–Mar 2024 | Next.js promotions, validated booking/reCAPTCHA, shared API-driven mega menu, responsive pages, and Sentry reporting/tracing/replay/profiling; user-confirmed NestJS/TypeORM backend and PHP/Laravel CMS using MySQL (Nov 17, 2026; no repository supplied). The displayed period scopes the internship contribution, not a claim about the entire product’s lifetime. |
 | HabiStride | Independent, May–Jun 2026 | Next.js + NestJS + PostgreSQL habit product; 24 REST handlers, 7 controllers, 10 TypeORM entities, daily Asia/Bangkok snapshots. |
 | NgoaiNguNgay | Capstone, May–Sep 2024 | User corrected the year on Nov 14, 2026. Role-aware React/Vite learning, tutoring/booking and SignalR messaging; 16 routes and 79 component files. |
 | Trivia Quiz | Independent, Apr–May 2026 | Next.js + MongoDB session-based quiz; server-side answer validation, duplicate-score protection, and 1-hour TTL cleanup. |
@@ -175,6 +175,8 @@ This is a dark editorial portfolio, not a generic SaaS dashboard. Preserve its i
 - Do not reduce contrast, remove labels, disable zoom, or remove focus outlines for aesthetic reasons.
 
 ## Content and feature change rules
+
+Career outcomes should connect the implementation to a supported functional result. Treat virtualization, memoization, server rendering and instrumentation as mechanisms; do not imply measured performance, SEO, memory or reliability improvements without evidence. Keep the approved contribution wording in `lib/projects.ts` while retaining portfolio-only projects and detail.
 
 When adding or editing a project:
 
