@@ -27,7 +27,7 @@ The site is organized around real project evidence. Each selected work item conn
 
 ![Selected Work carousel showing the TapMood case study](./public/images/readme/portfolio-selected-work-desktop.png)
 
-The portfolio currently documents work across Three.js, Fastify, Flutter, ASP.NET Core, NestJS, Next.js, React, Laravel, PostgreSQL, MongoDB, SignalR, Docker, and CMS-backed production systems. Project content lives in `lib/projects.ts`, while professional history and delivery evidence are maintained separately in `lib/experience.ts` and `lib/capabilities.ts`.
+The portfolio currently documents work across Three.js, Fastify, Flutter, ASP.NET Core, NestJS, Next.js, React, PHP/Laravel, PostgreSQL, MySQL, MongoDB, SignalR, Docker, and CMS-backed production systems. Project content lives in `lib/projects.ts`, while professional history and delivery evidence are maintained separately in `lib/experience.ts` and `lib/capabilities.ts`.
 
 OathFront adds solo game-development ownership: a browser-based PvE card game in active development, with four Three.js battlefields, direct card dragging, a deterministic TypeScript engine and bots, and server-authoritative match persistence. Its homepage is the primary project image; desktop and mobile gameplay captures show the 3D battle interface.
 
