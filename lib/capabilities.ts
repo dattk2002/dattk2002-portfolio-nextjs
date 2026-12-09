@@ -85,6 +85,8 @@ export const technologyMarquee = [
   "React Query",
   "Docker",
   "Render",
+  "AWS Cognito",
+  "Amazon S3",
   "Cloudinary",
   "FFmpeg",
   "Git",

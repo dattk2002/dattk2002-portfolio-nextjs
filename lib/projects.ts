@@ -267,7 +267,7 @@ export const projects: readonly Project[] = [
     context: "Client production",
     summary:
       "A multi-category repair-booking and commerce platform spanning customer journeys, content, accessories, and operational administration.",
-    ownership: "Contributed Next.js/TypeScript customer interfaces during the DAN SOLUTIONS internship: promotions, repair booking, shared navigation, responsive layouts, and Sentry instrumentation. Also worked with the NestJS/TypeORM backend and PHP/Laravel CMS using MySQL.",
+    ownership: "Contributed Next.js/TypeScript customer interfaces during the DAN SOLUTIONS internship: promotions, repair booking, shared navigation, responsive layouts, and Sentry instrumentation. Integrated AWS Cognito login. Also worked with the NestJS/TypeORM backend and PHP/Laravel CMS using MySQL.",
     technologies: [
       "Next.js",
       "React",
@@ -277,6 +277,7 @@ export const projects: readonly Project[] = [
       "Zod",
       "REST API",
       "reCAPTCHA",
+      "AWS Cognito",
       "Sentry",
       "NestJS",
       "TypeORM",
@@ -286,7 +287,7 @@ export const projects: readonly Project[] = [
     ],
     outcomes: [
       "Contributed PHP/Laravel features to Fastcare's MySQL-backed admin CMS, supporting the client's website administration.",
-      "Built a responsive Next.js/TypeScript promotion page that lets users browse API-backed product/service listings and load additional results.",
+      "Integrated AWS Cognito login for user authentication; built a responsive Next.js/TypeScript promotion page with API-backed product/service listings and load-more navigation.",
       "Implemented a repair-booking journey covering store/appointment selection, React Hook Form/Zod validation, API submission, and confirmation; added client-side reCAPTCHA gating to booking and comment forms.",
       "Consolidated homepage/header service navigation into a shared, API-driven mega menu with reusable TypeScript interfaces; updated responsive Tailwind layouts and typography across product, service, blog, promotion, and static pages.",
       "Instrumented Next.js client/server/edge runtimes with Sentry error reporting and tracing, plus client-side session replay and browser profiling for runtime diagnostics.",
@@ -295,6 +296,7 @@ export const projects: readonly Project[] = [
     approach: "Used shared navigation and typed API data to connect service discovery to validated booking and confirmation flows. Responsive Tailwind layouts support the customer pages, client-side reCAPTCHA gates form submission, and Sentry captures errors and performance traces across the Next.js runtime surfaces.",
     architecture: [
       "Next.js/React customer interfaces with TypeScript and Tailwind CSS",
+      "AWS Cognito login for user authentication",
       "NestJS/TypeORM backend",
       "PHP/Laravel CMS backed by MySQL",
       "API-backed promotion, product, and service listings with load-more navigation",
@@ -518,19 +520,20 @@ export const projects: readonly Project[] = [
     context: "Client production",
     summary:
       "A shared publishing foundation for corporate, media, and admin experiences across multiple business verticals.",
-    ownership: "Built API-backed CMS modules, permission-aware administration and editorial workflows, Puck page-builder blocks, product integrations, and server-rendered public navigation at DAN SOLUTIONS.",
+    ownership: "Built API-backed CMS modules, permission-aware administration and editorial workflows, Puck page-builder blocks, product integrations, and server-rendered public navigation at DAN SOLUTIONS. Integrated Amazon S3 with TamdaOne's Strapi backend for image/video media.",
     technologies: [
       "Next.js App Router",
       "React",
       "TypeScript",
       "Tailwind CSS",
       "Strapi",
+      "Amazon S3",
       "Zustand",
       "Puck",
       "REST API",
     ],
     outcomes: [
-      "Built API-backed CMS modules for customers, campaigns, subscribers, contact submissions, and recruitment candidates, enabling record management through validated forms, searchable/paginated tables, duplication, and bulk actions.",
+      "Built API-backed CMS modules to manage customers, campaigns, subscribers, contact submissions, and recruitment candidates through validated forms, searchable/paginated tables, duplication, and bulk actions; integrated Amazon S3 with TamdaOne's Strapi backend for image/video uploads and storage.",
       "Implemented role-management screens and shared Zustand permission state, aligning CMS navigation, action visibility, and access-denied views with the user's assigned permissions.",
       "Created responsive Puck blocks for editor-configurable timelines, team profiles, carousels, notifications, registration, services, and FAQs; connected EAN-selected TamdaExpress products to TamdaFoods with prices, stock, pack sizes, product links, and loading/error states.",
       "Refactored Tamda Media/TamdaOne headers and footers into Next.js server components, rendering locale-specific CMS menus, banners, and settings on the server while retaining interactive navigation.",
@@ -542,6 +545,7 @@ export const projects: readonly Project[] = [
       "Next.js App Router public sites with server-rendered CMS headers and footers",
       "React/TypeScript administrative modules with validated forms and searchable, paginated tables",
       "Shared Zustand permission state for navigation, actions, and access-denied guards",
+      "Strapi backend integrated with Amazon S3 for TamdaOne image/video uploads and storage",
       "Responsive Puck page-builder blocks",
       "EAN-selected product integration across TamdaExpress and TamdaFoods",
       "Permission-aware editorial approval, rejection, publishing, and scheduling",
