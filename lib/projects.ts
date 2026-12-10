@@ -117,7 +117,7 @@ export const projects: readonly Project[] = [
     liveUrls: [
       {
         label: "HuntingAlice",
-        href: "https://main.ha-internal.dev"
+        href: "https://app.huntingalice.com"
       }
     ],
     featured: false
