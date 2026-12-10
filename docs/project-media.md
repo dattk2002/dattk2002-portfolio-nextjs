@@ -1,15 +1,15 @@
 # Project links and screenshot provenance
 
-`lib/projects.ts` is the canonical source for project links and gallery assets. The Bravodemy and HuntingAlice URLs match the current General CV and the GitHub profile repository's README, checked on 2026-11-20:
+`lib/projects.ts` is the canonical source for project links and gallery assets. The Bravodemy URL was checked against the General CV and GitHub profile README on 2026-11-20. The owner corrected HuntingAlice's product domain on 2026-12-10; this URL is synchronized with all three master CVs and the local portfolio:
 
 - Bravodemy: https://main.bd-internal.dev
-- HuntingAlice: https://main.ha-internal.dev
+- HuntingAlice: https://app.huntingalice.com
 
 ## HuntingAlice dashboard image
 
 - Asset: `public/images/projects/huntingalice-main.webp`
 - Source: screenshot supplied by the owner in the conversation on 2026-11-21 (Vietnam date), replacing the earlier public login capture.
-- Product link: https://main.ha-internal.dev
+- Product link: https://app.huntingalice.com
 - Shown screen: signed-in HuntingAlice dashboard, including campaign navigation, company readiness and decision-maker review panels.
 - Original capture URL, timestamp, viewport and device scale factor: not supplied; the image was not recaptured by the agent.
 - Image dimensions: 1668 x 956 pixels.
