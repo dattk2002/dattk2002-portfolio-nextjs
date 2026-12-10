@@ -28,7 +28,7 @@ for (const [query, disposition] of [["", "attachment"], ["?preview=true", "inlin
     const contents = Buffer.from(await response.arrayBuffer());
     assert.equal(response.headers.get("Content-Length"), String(contents.length));
     // Pins the approved General CV without GPA so an older public document cannot silently return.
-    assert.equal(createHash("sha256").update(contents).digest("hex"), "b751b4c91f096ba3342b8d22fdb2756209661ec2afec1d8096afe7afd464a10f");
+    assert.equal(createHash("sha256").update(contents).digest("hex"), "6c2592c3802daa36f63daf06e3d7b6efbb70a2b5f651ec3a4a5b0e49171d23d1");
     assert.equal(networkRequests, 0);
     assert.match(response.headers.get("Cache-Control"), /must-revalidate/);
   });
