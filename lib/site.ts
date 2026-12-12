@@ -39,7 +39,7 @@ export const siteConfig = {
   phoneHref: "+84983564074",
   github: "https://github.com/dattk2002",
   linkedin: "https://www.linkedin.com/in/kimdat0705/",
-  portraitPath: "/images/tran-kim-dat-portrait-2026.webp",
+  portraitPath: "/images/tran-kim-dat-portrait-studio-2026.webp",
   cvPath: "/api/cv",
   cvPreviewPath: "/api/cv?preview=true",
   cvDownloadName: "CV - Tran Kim Dat - Software Engineer.pdf",
