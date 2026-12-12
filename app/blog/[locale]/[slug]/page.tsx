@@ -159,7 +159,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                       alt={`Portrait of ${siteConfig.name}`}
                       fill
                       sizes="48px"
-                      className="object-cover object-center"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div>
